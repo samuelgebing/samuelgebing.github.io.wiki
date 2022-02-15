@@ -1,4 +1,4 @@
-Welcome to my Wiki!
+# Welcome to my Wiki!
 
 On this space I will put reflections and important things for me remember next.
 
